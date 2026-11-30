@@ -6,7 +6,7 @@ authors = ["Eleanor Young <developer@nausicaea.net>"]
 edition = "2024"
 
 [dependencies]
-anyhow = { version = "=1.0.104" }
+anyhow = { version = "=1.0.105" }
 chrono = { version = "=0.4.45", features = ["serde"] }
 clap = { version = "=4.6.9", features = ["derive", "env", "help", "std"] }
 hex = { version = "=0.4.3", features = ["alloc"] }
