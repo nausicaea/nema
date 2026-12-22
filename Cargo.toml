@@ -17,8 +17,8 @@ tokio = { version = "=1.54.2", features = ["macros", "rt", "rt-multi-thread", "f
 tokio-stream = { version = "=0.1.19" }
 tokio-util = { version = "=0.7.20", features = ["io"] }
 toml = { version = "=1.2.3", features = ["serde", "display", "parse"] }
-tracing = { version = "=0.1.44", features = ["attributes"] }
-tracing-subscriber = { version = "=0.3.23", features = ["env-filter", "fmt"] }
+tracing = { version = "=0.1.45", features = ["attributes"] }
+tracing-subscriber = { version = "=0.3.24", features = ["env-filter", "fmt"] }
 
 [dev-dependencies]
 rstest = "=0.29.1"
